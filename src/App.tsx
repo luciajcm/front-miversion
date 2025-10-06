@@ -4,7 +4,6 @@ import NavBar from './components/NavBar'
 import ErrorBoundary from './components/ErrorBoundary'
 import { AuthProvider } from './contexts/AuthContext'
 import ProtectedRoute from './components/ProtectedRoute'
-import ProfilePage from './pages/ProfilePage';
 import { Loader2 } from 'lucide-react'
 import './App.css'
 

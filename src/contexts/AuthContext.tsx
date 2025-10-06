@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
-import { authAPI, User, LoginData, RegisterData } from '../api/auth';
-
+import { authAPI } from '../api/auth';
+import type { User, LoginData, RegisterData } from '../api/auth';
 interface AuthContextType {
   currentUser: User | null;
   login: (data: LoginData) => Promise<void>;
